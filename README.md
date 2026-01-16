@@ -1,6 +1,6 @@
-# YanQi Flight Control Board V3.0
+# YanQi Quadrotor Flight Control Board V3.0
 
-**3 x IMU & Baro & 4 x ESC small size PX4 for MAV research.**
+**3 x IMU & Baro & 4 x ESC small size AIO Flight Control Board for MAV research.**
 
 <div align=center><img src="Pictures/20240504174031.png" width="800"></div>
 
